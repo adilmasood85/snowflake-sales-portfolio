@@ -1,0 +1,5 @@
+region_id,region_name,country,sales_zone,region_manager,customer_count,order_count,total_order_value
+1,Midwest,USA,Zone C,Regional Manager Midwest,10,36,27872.91
+2,Northeast,USA,Zone B,Regional Manager Northeast,16,67,48847.61
+3,South,USA,Zone D,Regional Manager South,11,46,35014.79
+4,West,USA,Zone A,Regional Manager West,13,51,44564.20
